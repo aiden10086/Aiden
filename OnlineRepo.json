@@ -1,9 +1,25 @@
 [
   {
-    "Name": "朝日小仙女连线",
-    "Author": "aiden10086",
+    "Name": "DSR 自动移动小工具",
+    "Guid": "5d48f21b-8e7c-4a99-b1c2-3d4e5f6a7b8d",
+    "Version": "1.2.0.0",
+    "Author": "Adapted",
+    "DownloadUrl": "https://raw.githubusercontent.com/aiden10086/Aiden/main/DSR%20%E8%87%AA%E5%8A%A8%E7%A7%BB%E5%8A%A8%E5%B0%8F%E5%B7%A5%E5%85%B7.cs",
+    "Note": "基于Karlin和Usami两位老师魔改，需要 PromeRotation GreenMove。",
+    "UpdateTime": "2026-12-26T12:00:00Z",
+    "TerritoryIds": [
+      968,
+      1112
+    ]
+  },
+  {
+    "Name": "小仙女连线",
     "Guid": "a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6e",
-    "FileName": "FairyLineDrawer.cs",
-    "DownloadUrl": "https://raw.githubusercontent.com/aiden10086/Aiden/main/FairyLineDrawer.cs"
+    "Version": "1.0.3.1",
+    "Author": "Aiden",
+    "DownloadUrl": "https://raw.githubusercontent.com/aiden10086/Aiden/main/%E5%B0%8F%E4%BB%99%E5%A5%B3%E8%BF%9E%E7%BA%BF.cs",
+    "Note": "",
+    "UpdateTime": "2026-12-26T12:00:00Z",
+    "TerritoryIds": []
   }
 ]
