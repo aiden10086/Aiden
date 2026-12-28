@@ -13,7 +13,7 @@ using Newtonsoft.Json;
 
 namespace DsrAutoMoveOnly
 {
-    [ScriptType(name: "DSR 自动移动小工具", territorys: [968, 1112], guid: "5d48f21b-8e7c-4a99-b1c2-3d4e5f6a7b8d", version: "1.2.0.0", author: "Adapted",
+    [ScriptType(name: "DSR 自动移动小工具", territorys: [968, 1112], guid: "5d48f21b-8e7c-4a99-b1c2-3d4e5f6a7b8d", version: "1.2.0.0", author: "Aiden",
         note: "基于Karlin和Usami两位老师魔改。需要 PromeRotation GreenMove。P7地火固定绝不去前方（usami）。P5二运索尼沿用 Karlin 横排法求解。P6 十字火要穿的第一轮火球范围改色：第一波十字火用自定义颜色，第二、三波保持原版危险色与位置/延迟；若Karlin绝龙诗绘图脚本也画了 P6 火球范围，请关闭其一避免叠加。")]
     public class DsrAutoMoveOnly
     {
